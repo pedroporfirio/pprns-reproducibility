@@ -28,11 +28,22 @@ python3 benchmarks/benchmark_full_add_sub_v633.py --quick
 
 Python 3.10+ with its standard library is sufficient for the Python scripts. For the optional C++17 benchmark, use a GNU-compatible C++ compiler. Timing values vary across hardware and Python/C++ implementations.
 
+
+### One-command verification
+
+From the repository root, run:
+
+```bash
+python3 run_checks.py
+```
+
+For the full original-sized benchmark campaigns, use `python3 run_checks.py --full`; for the optional C++17 top-digit benchmark, use `python3 run_checks.py --run-cpp`. The runner creates new logs and generated JSON/CSV in `run_results/` and keeps the recovered historical files unchanged. A successful test run validates the finite test cases only.
+
 ## Reproducibility boundaries
 
 The code and data are a curated snapshot, not a complete record of every development run. Some supplementary illustrative percentages were checked with independent resampling but the original raw draws for those rows were not all recovered. See the companion archive's documentation before interpreting them as exact historical replications.
 
-**No software license has yet been granted.** Until a license is explicitly selected, public availability should not be interpreted as permission to redistribute or incorporate the source into other software. See `LICENSING_NOTE.md` when published.
+**No software license has yet been granted.** Until a license is explicitly selected, public availability should not be interpreted as permission to redistribute or incorporate the source into other software. See [LICENSING_NOTE.md](LICENSING_NOTE.md).
 
 ## Citation and permanence
 
