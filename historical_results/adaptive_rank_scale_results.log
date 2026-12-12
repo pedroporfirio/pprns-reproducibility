@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "seed": 63420261120,
+  "n_queries": 5830,
+  "by_type": {
+    "abs": {
+      "samples": 1155,
+      "mean_precision": 8.22,
+      "max_precision": 16,
+      "lattice_cases": 10,
+      "precision_above_sufficient_rank_bound": 239
+    },
+    "abs_exact_boundary": {
+      "samples": 18,
+      "mean_precision": 120,
+      "max_precision": 512,
+      "lattice_cases": 18,
+      "precision_above_sufficient_rank_bound": 18
+    },
+    "add": {
+      "samples": 1155,
+      "mean_precision": 8.27,
+      "max_precision": 16,
+      "lattice_cases": 8,
+      "precision_above_sufficient_rank_bound": 229
+    },
+    "add_exact_boundary": {
+      "samples": 18,
+      "mean_precision": 120,
+      "max_precision": 512,
+      "lattice_cases": 18,
+      "precision_above_sufficient_rank_bound": 18
+    },
+    "mul": {
+      "samples": 1155,
+      "mean_precision": 8.39,
+      "max_precision": 16,
+      "lattice_cases": 3,
+      "precision_above_sufficient_rank_bound": 242
+    },
+    "mul_exact_boundary": {
+      "samples": 1,
+      "mean_precision": 8,
+      "max_precision": 8,
+      "lattice_cases": 1,
+      "precision_above_sufficient_rank_bound": 1
+    },
+    "sub": {
+      "samples": 1155,
+      "mean_precision": 8.3,
+      "max_precision": 16,
+      "lattice_cases": 4,
+      "precision_above_sufficient_rank_bound": 236
+    },
+    "sub_exact_boundary": {
+      "samples": 18,
+      "mean_precision": 120,
+      "max_precision": 512,
+      "lattice_cases": 18,
+      "precision_above_sufficient_rank_bound": 18
+    },
+    "xnorm": {
+      "samples": 1155,
+      "mean_precision": 7.6,
+      "max_precision": 16,
+      "lattice_cases": 0,
+      "precision_above_sufficient_rank_bound": 40
+    }
+  },
+  "max_precision": 512,
+  "max_rounds": 8,
+  "n_lattice_cases": 80,
+  "n_precision_above_sufficient_rank_bound": 1041,
+  "note": "Exact-integer/Fraction oracle validates adaptive rank and fixed-level-boundary scale predicates. The cutoff count denotes a precision comparison, not an eager fallback call. These tests are not a proof of asymptotic mean bit complexity.",
+  "examples": {
+    "5": {
+      "mean_add_precision": 5.14,
+      "bit_length_Lk": 12
+    },
+    "10": {
+      "mean_add_precision": 6.97,
+      "bit_length_Lk": 33
+    },
+    "20": {
+      "mean_add_precision": 9.37,
+      "bit_length_Lk": 89
+    },
+    "30": {
+      "mean_add_precision": 9.83,
+      "bit_length_Lk": 155
+    }
+  }
+}

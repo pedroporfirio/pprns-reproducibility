@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "unequal_level_pairs_checked": 4950,
+  "max_width_observed": 2,
+  "first_max_width_example": [
+    2,
+    2,
+    2,
+    4
+  ],
+  "product_samples": 80000,
+  "prefix_boundary_checks": 1053,
+  "prefix_repetition_checks": 4212,
+  "crt_top_digit_checks": 20000,
+  "lut_digit_checks": 573090,
+  "table_sizes": [
+    {
+      "k": 3,
+      "entries": 6,
+      "bytes": 6
+    },
+    {
+      "k": 4,
+      "entries": 30,
+      "bytes": 30
+    },
+    {
+      "k": 5,
+      "entries": 210,
+      "bytes": 210
+    },
+    {
+      "k": 6,
+      "entries": 2310,
+      "bytes": 2310
+    },
+    {
+      "k": 7,
+      "entries": 30030,
+      "bytes": 30030
+    },
+    {
+      "k": 8,
+      "entries": 510510,
+      "bytes": 510510
+    }
+  ],
+  "caveat": "finite tests only; the general mathematical claims require the manuscript proofs."
+}

@@ -1,0 +1,16 @@
+k,bits_L,n,repeats,method,median_us,min_us,mean_F,max_F,mean_rounds,lattice_count
+10,33,480,5,direct_full_CRT,4.014,3.654,,,,
+10,33,480,5,dyadic_no_shadow,6.099,5.703,9.117,16,2.14,0
+10,33,480,5,dyadic_valid_shadow,7.255,7.081,7.85,16,1.894,0
+20,89,480,5,direct_full_CRT,7.001,6.81,,,,
+20,89,480,5,dyadic_no_shadow,10.351,10.182,10.417,32,2.3,0
+20,89,480,5,dyadic_valid_shadow,13.091,12.653,9.483,32,2.183,0
+40,227,480,5,direct_full_CRT,14.126,13.058,,,,
+40,227,480,5,dyadic_no_shadow,19.705,19.504,12.2,32,2.523,0
+40,227,480,5,dyadic_valid_shadow,24.682,23.678,10.417,16,2.302,0
+80,553,480,5,direct_full_CRT,30.186,28.226,,,,
+80,553,480,5,dyadic_no_shadow,49.303,46.573,15.067,32,2.879,0
+80,553,480,5,dyadic_valid_shadow,57.118,54.118,12.35,32,2.542,0
+128,990,480,5,direct_full_CRT,65.112,57.608,,,,
+128,990,480,5,dyadic_no_shadow,91.435,85.167,16.233,32,3.015,0
+128,990,480,5,dyadic_valid_shadow,103.203,91.111,14.017,32,2.746,0

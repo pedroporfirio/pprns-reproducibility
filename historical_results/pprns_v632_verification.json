@@ -1,0 +1,8 @@
+{
+  "exhaustive_k2": 36,
+  "exhaustive_k3": 900,
+  "exhaustive_k4": 44100,
+  "random_equal_level_pairs": 14000,
+  "adversarial_input_pairs": 18,
+  "status": "PASS"
+}

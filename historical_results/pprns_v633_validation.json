@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "test_pairs_exhaustive": 50410,
+  "boundary_implementations_verified": 1600,
+  "exact_subtraction_boundary_checks": 1740,
+  "precompute_ms": 111.542,
+  "n_samples_per_scenario": 300,
+  "repeats": 5,
+  "comparisons": 150,
+  "scenarios": 30,
+  "methods": [
+    "wide",
+    "local",
+    "hybrid",
+    "dyadic",
+    "shadow"
+  ],
+  "notes": [
+    "All methods start from signed canonical PPRNS words and output signed canonical words.",
+    "Future residues for shadow path are provided in the input state: creation/maintenance excluded.",
+    "CRT constants, cross-level modulo matrices and dyadic thresholds are cached: setup measured separately.",
+    "Full-width wide integer decoding in wide/local/hybrid paths is charged online.",
+    "CPython timings, not architecture-independent speed claims."
+  ]
+}
