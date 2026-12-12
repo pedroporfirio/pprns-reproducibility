@@ -47,6 +47,12 @@ The code and data are a curated snapshot, not a complete record of every develop
 
 ## Citation and permanence
 
-Please cite the manuscript after publication and identify the exact code revision used. A DOI will be added only after an archival deposit (e.g., Zenodo) has actually been completed. No DOI is claimed at this stage.
+The release `tocs-v6.56-repro-1` (12 December 2026) has been archived in Zenodo:
+
+- **Version-specific DOI (cite for exact reproducibility):** https://doi.org/10.5281/zenodo.25122155
+- **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25122154
+- **Corresponding GitHub release:** https://github.com/pedroporfirio/pprns-reproducibility/releases/tag/tocs-v6.56-repro-1
+
+For reproducibility, cite the **version-specific DOI** and, once the manuscript is published, also cite the research article. Changes to the GitHub default branch after the release do not alter the version already deposited in Zenodo.
 
 Contact: Pedro Porfirio Muniz Farias (ORCID: 0000-0002-6344-4448).
