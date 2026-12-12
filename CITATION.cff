@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these PPRNS research scripts, please cite the accompanying article once published."
+preferred-citation:
+  type: article
+  title: "Progressive Prime Residue Number System: Mathematical Properties and Algorithms"
+  authors:
+    - family-names: Farias
+      given-names: Pedro Porfirio Muniz
+      orcid: "https://orcid.org/0000-0002-6344-4448"
+  year: 2026
+title: "PPRNS reference verification code and audit data (manuscript v6.56)"
+authors:
+  - family-names: Farias
+    given-names: Pedro Porfirio Muniz
+    orcid: "https://orcid.org/0000-0002-6344-4448"
+version: "0.1.0-pre-submission"
