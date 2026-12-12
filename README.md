@@ -43,7 +43,7 @@ For the full original-sized benchmark campaigns, use `python3 run_checks.py --fu
 
 The code and data are a curated snapshot, not a complete record of every development run. Some supplementary illustrative percentages were checked with independent resampling but the original raw draws for those rows were not all recovered. See the companion archive's documentation before interpreting them as exact historical replications.
 
-**No software license has yet been granted.** Until a license is explicitly selected, public availability should not be interpreted as permission to redistribute or incorporate the source into other software. See [LICENSING_NOTE.md](LICENSING_NOTE.md).
+**License:** Original source code and associated software documentation are available under the [MIT License](LICENSE), Copyright (c) 2026 Pedro Porfirio Muniz Farias. The historical result files and the manuscript have separate rights considerations; see [LICENSING_NOTE.md](LICENSING_NOTE.md).
 
 ## Citation and permanence
 
